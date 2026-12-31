@@ -98,6 +98,7 @@ footer{font-size:0.875rem;color:var(--soft);margin-top:18px;line-height:1.5}
  .gate{padding:6px 11px}.gate b{font-size:1.0625rem}.gate span{font-size:0.8125rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.jump{margin-top:6px;min-height:44px;padding:8px 16px;border:1.5px solid #41683f;border-radius:999px;background:none;color:#41683f;font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
@@ -170,7 +171,7 @@ const S=[
  {h:'老屋',n:4,p:'有天井，也有紅磚灶。大家在門口排成一排往裡面看，牆上還留著合興路的門牌。'},
  {h:'福德廟、石柱和菜圃',n:3,p:'山腳下的福德廟、石階旁的石柱，還有菜圃裡的紅葉菜。'}],tip:'這裡沒有指標，沒有人帶的話要很小心，也可以跟著海波浪的走讀來。老屋很久沒有人住，在外面看就好。過鐵道請走鐵路橋下的路，不要跨越軌道。菜圃是人家種的，不要踩進去。'},
 {id:'dali',g:'sea',n:'大里',art:'book',x:69.3,y:41.6,a:[55,33],ll:'24.9640,121.9220',
- p:'大溪往北一站。早上的海蝕平台很漂亮，我就坐在那邊看書。餓了，海堤旁邊有海鮮麵線。',see:['退潮後露出來的海蝕平台','老街、廟宇和海堤'],tip:'平台受潮汐影響，先查潮汐，不要背對海浪。',src:[['海波浪：海村開路','https://changemaker.yda.gov.tw/Lesson?u=570']]},
+ p:'大溪往北一站。早上的海蝕平台很漂亮，我就坐在那邊看書。餓了，海堤旁邊有海鮮麵線。',see:['退潮後露出來的海蝕平台','<b>大里天公廟</b>（草嶺慶雲宮）：1836 年建廟，拜的是玉皇大帝。背後是山，前面就是太平洋，天氣好的時候看得到龜山島<br><button class="jump" data-s="tiangong">去看大里天公廟</button>','老街和海堤'],tip:'平台受潮汐影響，先查潮汐，不要背對海浪。',src:[['海波浪：海村開路','https://changemaker.yda.gov.tw/Lesson?u=570']]},
 {id:'shicheng',g:'sea',n:'石城',art:'net',x:86.6,y:35.2,a:[68,26],ll:'24.9797,121.9511',
  p:'小小的漁港，以定置漁法聞名：把網固定在海裡，等魚自己游進來。',see:['石城漁港與定置漁法展示館','比一比：定置網、一支釣和牽罟有什麼不同'],meet:['石城光榮船隊的青年漁夫張巍瀚'],tip:'展示館的開放時間沒有查到，去之前先詢問。',src:[['海路漁鐵','https://changemaker.yda.gov.tw/Lesson?u=663'],['漁具卍解','https://changemaker.yda.gov.tw/Lesson?u=530']]},
 {id:'tunnel',g:'sea',n:'舊草嶺隧道',art:'tunnel',x:30,y:28,a:[70.6,18.9],ll:'24.9938,121.9570',
@@ -199,7 +200,7 @@ const S=[
 {id:'taoyuan',g:'mountain',n:'桃源谷',art:'hill',x:22,y:33,a:[33,38],ll:'24.9685,121.8965',
  p:'爬上稜線，眼前是一整片大草原和太平洋。<br>有很多路線可以上去，有一個小時就能攻頂的，也有更長的。<br>我上次嘗試從草嶺古道上桃源谷，從大溪登山口下，是真的蠻大一圈的，有點耗體力。所以如果要這樣子走的話，請確保平常有運動習慣或登山習慣。',see:['草原、稜線和遠遠的龜山島'],way:['<b>內寮線（最短）</b>：從新北貢寮吉林村上去，單程約 2 公里，大約半小時，一路是石階。原路來回，走路大約一個小時','<b>草嶺線</b>：從草嶺古道的埡口接過去，單程約 4.5 公里、大約 2.5 小時，走到埡口的時間要另外算','<b>大溪線</b>：從大溪漁港旁上去，單程約 5 公里、大約 2 小時以上，最陡，現在封閉中','<b>石觀音線</b>：大里和大溪中間上去，單程約 3.5 公里、大約 2 小時，又陡又滑，不建議新手走'],tip:'2026 年 12 月 31 日查到的現況：大溪段 10 月 22 日起暫停開放，現在不能從大溪上下山。草嶺古道 11 月 13 日已恢復。內寮線和石觀音線沒有列在管理處的異動表裡，出發前請先打電話問：03-978-0727。',src:[['管理處開放異動表','https://www.necoast-nsa.gov.tw/News-Content.aspx?a=6&l=1&nid=2365'],['各路線時間整理','https://uptogo.com.tw/%E6%88%B6%E5%A4%96%E6%B4%BB%E5%8B%95/%E6%A1%83%E6%BA%90%E8%B0%B7%E5%A4%A7%E8%8D%89%E5%8E%9F-%E8%A6%81%E8%B5%B0%E5%A4%9A%E4%B9%85%EF%BC%9F'],['步道現況','https://toucheng.yilanminsu.com.tw/news/toucheng-typhoon-recovery-attractions-status'],['東北角管理處','https://www.necoast-nsa.gov.tw/Attraction-Content.aspx?a=269&l=1']]},
 {id:'tiangong',g:'mountain',n:'大里天公廟',art:'congee',x:88,y:45,a:[77.5,36],ll:'24.9699,121.9249',
- p:'走草嶺古道的人，都會在這裡歇腳。芒花季的時候，廟裡還會煮平安粥請大家吃。',see:['「壯膽石」：古時旅人出發前，撿一顆圓石到廟裡過爐'],src:[['微笑台灣','https://smiletaiwan.cw.com.tw/article/6572'],['芒花季介紹','https://vivianexplore.tw/caoling-historic-trail-miscanthus/']]},
+ p:'正式名稱是草嶺慶雲宮，1836 年建廟，拜的是玉皇大帝。走草嶺古道的人，都會在這裡歇腳。芒花季的時候，廟裡還會煮平安粥請大家吃。',see:['廟前的太平洋，天氣好的時候看得到龜山島','「壯膽石」：古時旅人出發前，撿一顆圓石到廟裡過爐'],src:[['微笑台灣','https://smiletaiwan.cw.com.tw/article/6572'],['芒花季介紹','https://vivianexplore.tw/caoling-historic-trail-miscanthus/'],['大里天公廟介紹','https://itravel.ilantravel.com.tw/spot/dali-temple']]},
 {id:'caoling',g:'mountain',n:'草嶺古道',art:'grass',x:62,y:12,a:[79.8,18],ll:'24.9798,121.9263',
  p:'從貢寮走到大里的老路，全長 8.5 公里。每年 11 月，滿山都是芒花。',see:['埡口的海景','秋天的芒花'],tip:'想知道要走多久、幾點該折返，可以在 LINE 的「山裏里」傳「草嶺古道」。那是我男友阿泰整理的。',src:[['山裏里官方 LINE','https://line.me/R/ti/p/@627gaezx'],['東北角管理處','https://www.necoast-nsa.gov.tw/Attraction-Content.aspx?a=268&l=1']]}
 ];
